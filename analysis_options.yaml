@@ -1,0 +1,22 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# Minimal analyzer config: removed external include to avoid missing-package
+# errors when flutter_lints is not available in the environment. This keeps
+# basic analysis enabled while not depending on external packages.
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+
+linter:
+  rules:
+    # Keep the rule list minimal. Add more as needed.
+    avoid_print: false
+    prefer_single_quotes: false
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
